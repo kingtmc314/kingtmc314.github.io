@@ -20,7 +20,9 @@
 
 ## Vercel
 
-匯入 GitHub repository `kingtmc314/kingtmc314.github.io`，為此網站建立或連接一個 Vercel Project：
+正式網址：https://differentiation-and-curve-sketching.vercel.app/
+
+Vercel Project `differentiation-and-curve-sketching` 已連接 GitHub repository `kingtmc314/kingtmc314.github.io`，以 `main` 為 production branch。正式網址公開可用，不需要 Vercel 登入；GitHub Pages 同時保留。
 
 - Root Directory：`curve-analyzer`
 - Framework Preset：`Other`
@@ -29,7 +31,7 @@
 - Install Command：空白；執行時依賴由 CDN 載入。
 - Output Directory：`.`
 
-`curve-analyzer/vercel.json` 已保存上述靜態建置設定。必須同時在 Vercel Project 設定正確的 Root Directory；此檔案不會自行改變 Project Root Directory。Git 匯入成功後，`main` 的新提交會觸發 Vercel production deployment。部署完成與網址須以 Vercel 回報和正式網站檢查為準。
+`curve-analyzer/vercel.json` 已保存上述靜態建置設定。Vercel Project Root Directory 已設定為 `curve-analyzer`；此檔案不會自行改變 Project Root Directory。往後網站原始碼推送至 `main`，會由 Git 連接自動觸發 Vercel production deployment。
 
 官方設定文件：[靜態 Build 設定](https://vercel.com/docs/builds/configure-a-build)、[Git 部署](https://vercel.com/docs/git)、[同一 repo 的多個網站](https://vercel.com/docs/monorepos)。
 
@@ -48,9 +50,15 @@ npm test
 也可以直接檢查 Vercel 正式頁面：
 
 ```sh
-SITE_URL=https://YOUR-PROJECT.vercel.app/ npm run test:site
+SITE_URL=https://differentiation-and-curve-sketching.vercel.app/ npm run test:site
 ```
 
 若環境已有 Chromium，可用 `CHROMIUM_PATH=/usr/bin/chromium npm run test:site`。瀏覽器測試需要網絡以載入 CDN。測試截圖與 JSON 結果輸出至 `tests/artifacts/`，不加入 Git。
 
 `package.json` 的依賴僅供測試；部署網站不需要安裝它們。`node_modules`、Vercel 本地連接資訊、環境變數檔與臨時日誌均已排除於 Git。
+
+## 正式部署驗證
+
+2026-12-07，Vercel 首次 production deployment 回報 `READY`，來源提交為 `7792e523423d0b1671d7f8914ccb792f7a394732`。正式網址回傳 HTTP 200，HTML SHA256 與 GitHub 正式原始碼完全一致：`e699980cdb0a902c389bbd08af9d0edfee22b1d2159620af81181fb91949b54f`。
+
+Vercel 實站 46 項瀏覽器回歸測試全部通過，沒有未捕捉的 JavaScript 錯誤。例如 `exp(sin(x))` 在 `x=1` 有 21 步完整推導，精確結果保留為 `exp(sin(1))*cos(1)`，公式渲染及手機版測試均通過。

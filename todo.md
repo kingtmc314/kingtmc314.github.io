@@ -13,7 +13,7 @@
 - [x] 同步 GitHub main 最新修改，保留其他數學網站。
 - [x] 保存完整網站、可重現測試、依賴鎖定及來源／部署說明；33 項引擎及 46 項網站測試通過。
 - [x] 將 Vercel 靜態部署設定保存 GitHub。
-- [ ] 完成 Vercel 帳戶授權。
-- [ ] 連接 GitHub repo，以 curve-analyzer 為 Root Directory。
-- [ ] 部署 Vercel production 並核對正式網頁與精確推導。
-- [ ] 提供 GitHub 及 Vercel 正式網址。
+- [x] 完成 Vercel 帳戶授權。
+- [x] 連接 GitHub repo，以 curve-analyzer 為 Root Directory。
+- [x] 部署 Vercel production；正式 HTML 與 GitHub 原始碼完全一致，46 項實站瀏覽器測試通過。
+- [x] 保存 GitHub 及 Vercel 正式網址於 README。
