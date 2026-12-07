@@ -1,0 +1,16 @@
+{
+  "name": "differentiation-and-curve-sketching-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Regression tests for the static Differentiation and Curve Sketching website",
+  "scripts": {
+    "test": "npm run test:engine && npm run test:site",
+    "test:engine": "node tests/test-engine.cjs",
+    "test:site": "node tests/test-site.cjs"
+  },
+  "devDependencies": {
+    "katex": "0.16.9",
+    "mathjs": "12.4.3",
+    "playwright": "1.56.1"
+  }
+}
