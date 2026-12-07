@@ -13,7 +13,7 @@ node src/exact_solutions.js   # 執行 Node.js 數學測試
 
 **GitHub Pages：** 此儲存庫現有的 Pages 來源是 `main` 分支的根目錄 `/`，軌跡實驗室保留在 `locus-lab/`，網址為 <https://kingtmc314.github.io/locus-lab/>。請勿把 Pages 根目錄改為 `locus-lab`，以免影響此儲存庫的其他網站。
 
-**Vercel：** 連接同一個 GitHub 儲存庫，使用獨立專案並將 Root Directory 設為 `locus-lab`。本目錄的 `vercel.json` 指定不使用框架、不執行 build 或 install，並以專案根目錄 `.` 作為靜態輸出目錄；`index.html` 直接作為靜態 HTML 提供。Git 連接和部署啟用後，推送 production branch 會觸發正式部署，其他分支一般會建立預覽部署。
+**Vercel：** 正式網址為 <https://locus-lab-alpha.vercel.app/>。獨立的 `locus-lab` 專案連接此 GitHub 儲存庫，Root Directory 設為 `locus-lab`。本目錄的 `vercel.json` 指定不使用框架、不執行 build 或 install，並以專案根目錄 `.` 作為靜態輸出目錄；`index.html` 直接作為靜態 HTML 提供。推送 production branch 會觸發正式部署，其他分支一般會建立預覽部署。
 
 ## English
 
@@ -28,4 +28,4 @@ The assembler locates its files relative to itself, so it can also be invoked by
 
 **GitHub Pages:** This repository's existing Pages source is the root directory `/` of the `main` branch. Locus Lab remains at `locus-lab/` and is available at <https://kingtmc314.github.io/locus-lab/>. Do not change the Pages root to `locus-lab`, as that would affect the repository's other websites.
 
-**Vercel:** Connect the same GitHub repository using a separate project, with Root Directory set to `locus-lab`. This folder's `vercel.json` specifies no framework, build or install command, and uses the project root `.` as the static output directory; `index.html` is served as static HTML. With Git integration and deployments enabled, pushes to the production branch trigger production deployments; other branches generally create previews.
+**Vercel:** The production site is <https://locus-lab-alpha.vercel.app/>. The separate `locus-lab` project is connected to this GitHub repository, with Root Directory set to `locus-lab`. This folder's `vercel.json` specifies no framework, build or install command, and uses the project root `.` as the static output directory; `index.html` is served as static HTML. Pushes to the production branch trigger production deployments; other branches generally create previews.
